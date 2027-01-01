@@ -1,84 +1,65 @@
-# Stock Portfolio Tracker 📈
+# CodeAlpha Internship – Stock Portfolio Tracker
 
-## Project Description
+## Task 2: Stock Portfolio Tracker
 
-This is a Stock Portfolio Tracker developed using Python as part of the CodeAlpha Python Programming Internship.
+### Project Description
+The Stock Portfolio Tracker is a simple Python program that calculates the total investment value of a stock portfolio using manually defined stock prices.
 
-The program allows users to enter stock symbols and quantities, calculates the total value of each stock, and displays the overall portfolio investment value using predefined stock prices.
+### Features
+- Displays available stocks and their prices.
+- Allows users to enter stock names and quantities.
+- Calculates the investment value of each stock.
+- Calculates and displays the total investment value.
+- Checks for invalid stock names and quantities.
+- Saves the portfolio summary in a `portfolio_summary.txt` file.
 
-## Features
-
-- Displays available stocks and their predefined prices.
-- Allows users to enter stock symbols.
-- Accepts the quantity of shares.
-- Calculates individual stock values.
-- Calculates the total portfolio investment value.
-- Handles invalid stock symbols.
-- Validates the quantity entered by the user.
-
-## Technologies Used
-
+### Technologies Used
 - Python 3
-- Visual Studio Code
-
-## Concepts Used
-
 - Dictionaries
+- Functions
 - While loops
-- For loops
-- Conditional statements
+- If-else statements
 - User input and output
-- Arithmetic operations
-- Exception handling
+- Basic arithmetic
+- File handling
 
-## How to Run the Project
+### Stock Prices
+| Stock | Price |
+|---|---:|
+| AAPL | $180 |
+| TSLA | $250 |
+| GOOGL | $140 |
+| MSFT | $400 |
+| AMZN | $170 |
 
-1. Install Python 3.
-2. Open the project folder in VS Code.
-3. Open `stock_portfolio.py`.
-4. Open the terminal.
-5. Run:
+### How to Run
+1. Open the project in Visual Studio Code.
+2. Open `stock_tracker.py`.
+3. Run the Python program.
+4. Enter a stock name from the available list.
+5. Enter the quantity.
+6. Type `done` when finished.
+7. View the total investment value.
+8. Check `portfolio_summary.txt` for the saved portfolio details.
 
-```bash
-python stock_portfolio.py
+### Sample Output
+```text
+STOCK PORTFOLIO SUMMARY
+=======================
+AAPL | Quantity: 5 | Price: $180 | Investment: $900
+-----------------------
+Total Investment Value: $900
 ```
 
-6. Enter stock symbols and quantities.
-7. Type `done` to display the portfolio.
+### Learning Outcomes
+- Learned to use Python dictionaries.
+- Practised functions and loops.
+- Used conditional statements.
+- Applied basic arithmetic operations.
+- Learned file handling to save results.
 
-## Sample Calculation
+### Internship
+CodeAlpha – Python Programming Internship
 
-- AAPL: 5 × $180 = $900
-- TSLA: 2 × $250 = $500
-- GOOGL: 3 × $140 = $420
-
-Total Investment Value: $1820
-
-## Learning Outcomes
-
-Through this project, I learned:
-
-- How to use Python dictionaries.
-- How to accept and validate user input.
-- How to perform calculations.
-- How to use loops and conditional statements.
-- How to handle invalid inputs.
-- How to organize stock portfolio information.
-
-## Internship Details
-
-**Organization:** CodeAlpha
-
-**Domain:** Python Programming
-
-**Project:** Stock Portfolio Tracker
-
-**Task:** Task 2
-
-## Author
-
-**Name:** chandana
-
----
-
-Thank you for visiting my project!
+### Author
+chandana
